@@ -38,15 +38,16 @@ $ whoami
 
 <br clear="both">
 
-<img src="https://i.pinimg.com/originals/e7/d7/6a/e7d76abc0a77313464b0388a75940839.gif" align="left" width="180" alt="decorative gif">
-
 Quick Snapshot
 
-| Focus | Details |
-|---|---|
-| Current Work | Improving my GitHub profile and making new projects |
-| Learning | Mobile apps (Android Studio) and VR/game design (Unity 3D) |
-| Fun Fact | Always curious and ready to learn new things |
+<img src="https://i.pinimg.com/originals/e7/d7/6a/e7d76abc0a77313464b0388a75940839.gif" align="left" width="150" alt="decorative gif">
+
+<table align="right">
+  <tr><th>Focus</th><th>Details</th></tr>
+  <tr><td>Current Work</td><td>Improving my GitHub profile<br>and making new projects</td></tr>
+  <tr><td>Learning</td><td>Mobile apps (Android Studio)<br>and VR/game design (Unity 3D)</td></tr>
+  <tr><td>Fun Fact</td><td>Always curious and ready<br>to learn new things</td></tr>
+</table>
 
 <br clear="both">
 
