@@ -10,7 +10,6 @@ $ whoami
   <a href="https://thanmaya258.github.io/thanmaya-portfolio/"><img src="https://img.shields.io/badge/♡_portfolio-f48fb1?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/thanmaya-thattaparambil-rishi-b51a103b6/"><img src="https://img.shields.io/badge/୨୧_linkedin-f7a1bf?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://www.recodehive.com/u/thanmaya"><img src="https://img.shields.io/badge/✿_website-f9b3cc?style=for-the-badge" alt="Website"></a>
-  <a href="https://www.youtube.com/@thanmayarishi"><img src="https://img.shields.io/badge/♡_youtube-f48fb1?style=for-the-badge" alt="YouTube"></a>
   <br>
   <a href="https://pin.it/jRTzhnUML"><img src="https://img.shields.io/badge/୨୧_pinterest-f7a1bf?style=for-the-badge" alt="Pinterest"></a>
   <a href="https://letterboxd.com/thanmayax/"><img src="https://img.shields.io/badge/✿_letterboxd-f9b3cc?style=for-the-badge" alt="Letterboxd"></a>
