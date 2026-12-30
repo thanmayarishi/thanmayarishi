@@ -1,6 +1,10 @@
 ```
 $ whoami
 ```
+<p align="center">
+  <img src="wings.jpg" alt="pink angel wings" width="100%">
+</p>
+
 
 <h1 align="center"> Hi there, I'm <a href="#">Thanmaya</a> </h1>
 <!--- Adding Header Elements -->
