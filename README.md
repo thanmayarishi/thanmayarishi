@@ -1,12 +1,12 @@
 ```
 $ whoami
 ```
-<p align="center">
-  <img src="wings.jpg" alt="pink angel wings" width="100%">
+
+
+
+p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd6e7,100:fff0f5&height=200&section=header&text=hi%20there,%20im%20thanmaya&fontColor=b5657f&fontSize=45" alt="hi there, im thanmaya" width="100%">
 </p>
-
-
-<h1 align="center"> Hi there, I'm <a href="#">Thanmaya</a> </h1>
 <!--- Adding Header Elements -->
 <p align="center">
   <a href="https://thanmaya258.github.io/thanmaya-portfolio/">Portfolio</a> -
