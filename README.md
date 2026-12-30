@@ -37,7 +37,6 @@ $ whoami
 
 <br clear="both">
 
-Quick Snapshot
 
 Quick Snapshot
 
