@@ -85,7 +85,7 @@ $ whoami
   </p>
 </details>
 
-<img src="https://i.pinimg.com/originals/e0/6f/15/e06f1517501ea308822ab1fc2c9c77e8.gif" align="right" width="150" alt="decorative gif">
+<img src="https://i.pinimg.com/originals/a1/de/6f/a1de6ffcccd8c7748897c59e33ad397b.gif" align="right" width="150" alt="decorative gif">
 
 <p align="center">
   <b>thanks for stopping by.</b><br>
