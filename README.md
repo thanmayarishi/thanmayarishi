@@ -31,7 +31,7 @@ $ whoami
 
 - I am currently working on my GitHub profile. <br>
 - I an 11th grade student, working on  my portfolio  <br>
-- How to reach me: [Gmail](thanmaya.rishi@gmail.com)<br>
+- How to reach me: thanmaya.rishi@gmail.com <br>
 - I'm learning opensource from [recodehive](https://github.com/recodehive/recode-website)<br>
 
 💬 Ask me about Community Building, Opensource <br>
