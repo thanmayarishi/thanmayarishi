@@ -18,7 +18,7 @@ $ whoami
 </p>
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/0d/3e/21/0d3e21e54438e0c1273082e12a7ece05.gif" width="200" alt="pink aesthetic gif">
+  <img src="https://i.pinimg.com/originals/0d/3e/21/0d3e21e54438e0c1273082e12a7ece05.gif" width="120" alt="pink aesthetic gif">
 </p>
 
 -----------------------------------------------------------
