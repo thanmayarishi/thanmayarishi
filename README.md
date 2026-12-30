@@ -28,7 +28,7 @@ $ whoami
 </p>
 
 <p align="center">
-  <img src="[https://i.pinimg.com/originals/0d/3e/21/0d3e21e54438e0c1273082e12a7ece05.gif](https://i.pinimg.com/originals/03/3b/7f/033b7fbbfe589c3c4bc34e6c1759fe97.gif)" width="120" alt="pink aesthetic gif">
+  <img src="[[https://i.pinimg.com/originals/0d/3e/21/0d3e21e54438e0c1273082e12a7ece05.gif](https://i.pinimg.com/originals/03/3b/7f/033b7fbbfe589c3c4bc34e6c1759fe97.gif)](https://i.pinimg.com/originals/b3/18/e6/b318e69759178cec1e382161307ba489.gif)" width="120" alt="pink aesthetic gif">
 </p>
 
 👨🏻‍💻 **About Me**<img src="https://raw.githubusercontent.com/sanjay-kv/sanjay-kv/refs/heads/main/Assets/git-home.gif" min-width="300px" max-width="200px" width="250px" align="right"> 
