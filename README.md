@@ -85,12 +85,16 @@ $ whoami
   </p>
 </details>
 
+<img src="https://i.pinimg.com/originals/e2/a4/25/e2a425bba28a0f0ce242696144f1c416.gif" align="right" width="150" alt="decorative gif">
+
 <p align="center">
   <b>thanks for stopping by.</b><br>
   have an idea we could build together? <a href="mailto:thanmaya.rishi@gmail.com">send me a note</a>
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=thanmaya258&label=profile+views&color=f48fb1&style=flat" alt="profile views">
 </p>
+
+<br clear="both">
 
 <!--- Footer End -->
 
