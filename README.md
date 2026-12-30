@@ -44,7 +44,7 @@ Quick Snapshot
 | Focus | Details |
 |---|---|
 | Current Work | Building and improving my GitHub profile |
-| Learning | School studies and coding basics |
+| Learning | Mobile Apps Development: Android Studio & VR and Game Design: Unity 3D |
 | Fun Fact | Always curious and ready to learn new things |
 
 
