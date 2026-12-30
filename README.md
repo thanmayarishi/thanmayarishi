@@ -37,8 +37,6 @@ $ whoami
 
 <br clear="both">
 
-<a href="https://open.spotify.com/track/1zFbBrZmJr1Z49HYe84dBg"><img src="https://img.shields.io/badge/▶_play_while_you_read-ffffff?style=for-the-badge" align="right" alt="play while you read"></a>
-
 Quick Snapshot
 
 Quick Snapshot
