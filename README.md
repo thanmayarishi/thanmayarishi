@@ -4,8 +4,8 @@ $ whoami
 
 
 
-p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd6e7,100:fff0f5&height=200&section=header&text=hi%20there,%20im%20thanmaya&fontColor=b5657f&fontSize=45" alt="hi there, im thanmaya" width="100%">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff69b4,100:ffb6d9&height=200&section=header&text=hi%20there,%20im%20thanmaya&fontColor=ffffff&fontSize=45" alt="hi there, im thanmaya" width="100%">
 </p>
 <!--- Adding Header Elements -->
 <p align="center">
