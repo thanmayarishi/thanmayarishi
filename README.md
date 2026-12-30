@@ -88,15 +88,14 @@ $ whoami
 <img src="https://i.pinimg.com/originals/a1/de/6f/a1de6ffcccd8c7748897c59e33ad397b.gif" align="right" width="150" alt="decorative gif">
 
 <p align="center">
+  <img src="https://i.pinimg.com/originals/a1/de/6f/a1de6ffcccd8c7748897c59e33ad397b.gif" width="180" alt="decorative gif">
+  <br><br>
   <b>thanks for stopping by.</b><br>
   have an idea we could build together? <a href="mailto:thanmaya.rishi@gmail.com">send me a note</a>
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=thanmaya258&label=profile+views&color=f48fb1&style=flat" alt="profile views">
 </p>
 
-<br clear="both">
-
 <!--- Footer End -->
-
 
 
