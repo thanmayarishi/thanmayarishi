@@ -38,6 +38,7 @@ $ whoami
 
 <br clear="both">
 
+<img src="https://i.pinimg.com/originals/e7/d7/6a/e7d76abc0a77313464b0388a75940839.gif" align="left" width="180" alt="decorative gif">
 
 Quick Snapshot
 
@@ -46,6 +47,8 @@ Quick Snapshot
 | Current Work | Improving my GitHub profile and making new projects |
 | Learning | Mobile apps (Android Studio) and VR/game design (Unity 3D) |
 | Fun Fact | Always curious and ready to learn new things |
+
+<br clear="both">
 
 
 | Project | Description & Links | Tech Stack |
