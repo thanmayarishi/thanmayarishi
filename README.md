@@ -50,7 +50,7 @@ Quick Snapshot
 
 | Project | Description & Links | Tech Stack |
 |---|---|---|
-| **Papa's Pomodoro Pal** | Custom focus timer built for my dad with customizable work/break intervals.<br>🔗 [Live App](https://father-focus-timer.lovable.app/) • [Source Code](https://github.com/thanmaya258/papa-s-pomodoro-pal) | TypeScript, React, AI |
+| **Pomodoro Pal** | Custom focus timer built for you with customizable work/break intervals.<br>🔗 [Live App](https://father-focus-timer.lovable.app/) • [Source Code](https://github.com/thanmaya258/papa-s-pomodoro-pal) | TypeScript, React, AI |
 | **Kitten Cafe Study Time** | Cozy study session tracker designed to make daily homework blocks engaging.<br>🔗 [Source Code](https://github.com/thanmaya258/kitten-cafe-study-time) | HTML, CSS, JS |
 ---
 <details>	
