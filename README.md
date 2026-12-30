@@ -33,6 +33,7 @@ $ whoami
 - I an 11th grade student, working on  my portfolio  <br>
 - How to reach me: thanmaya.rishi@gmail.com <br>
 - I'm learning opensource from [recodehive](https://github.com/recodehive/recode-website)<br>
+- I love designing
 
 💬 Ask me about Community Building, Opensource <br>
 
