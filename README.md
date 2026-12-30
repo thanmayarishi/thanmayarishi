@@ -27,6 +27,7 @@ $ whoami
   <img src="https://img.shields.io/badge/about_me-ffffff?style=for-the-badge" height="40" alt="about me">
 </p>
 
+<img src="https://i.pinimg.com/originals/03/3b/7f/033b7fbbfe589c3c4bc34e6c1759fe97.gif" align="right" width="120" height="130" alt="decorative gif">
 
 ✨ I am currently working on my GitHub profile. <br>
 🌱 I am 10th grade student, works on  my portfolio  <br>
@@ -34,10 +35,7 @@ $ whoami
 👯 I'm learning opensource from [recodehive](https://github.com/recodehive/recode-website)<br>
 💬 Ask me about Community Building, Opensource <br>
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/03/3b/7f/033b7fbbfe589c3c4bc34e6c1759fe97.gif" width="150" height="200" alt="decorative gif">
-</p>
-<!--- Adding Tech Stack open Section -->
+<br clear="both">
 
 
 Quick Snapshot
