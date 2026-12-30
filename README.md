@@ -35,6 +35,7 @@ $ whoami
 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/thanmaya-thattaparambil-rishi-b51a103b6)<br>
 👯 I'm learning opensource from [recodehive](https://github.com/recodehive/recode-website)<br>
 💬 Ask me about Community Building, Opensource <br>
+<br clear="both">
 <!--- Adding Tech Stack open Section -->
 
 
