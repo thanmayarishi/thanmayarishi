@@ -96,8 +96,6 @@ $ whoami
   <img src="https://komarev.com/ghpvc/?username=thanmaya258&label=profile+views&color=f48fb1&style=flat" alt="profile views">
 </p>
 
-<br clear="both">
-
 <!--- Footer End -->
 
 
