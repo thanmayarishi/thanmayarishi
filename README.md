@@ -42,7 +42,7 @@ $ whoami
   <img src="https://img.shields.io/badge/quick_snapshot-ffffff?style=for-the-badge" height="40" alt="quick snapshot">
 </p>
 
-<img src="https://i.pinimg.com/originals/e7/d7/6a/e7d76abc0a77313464b0388a75940839.gif" align="left" width="225" alt="decorative gif">
+<img src="https://i.pinimg.com/originals/b8/91/3a/b8913acc7cea4ff3fbdf23f2afa1aaa9.gif" align="left" width="225" alt="decorative gif">
 
 <table align="right">
   <tr><th>Focus</th><th>Details</th></tr>
