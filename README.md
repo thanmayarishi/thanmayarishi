@@ -27,6 +27,10 @@ $ whoami
   <img src="https://img.shields.io/badge/about_me-ffffff?style=for-the-badge" height="40" alt="about me">
 </p>
 
+<p align="center">
+  <img src="[https://i.pinimg.com/originals/0d/3e/21/0d3e21e54438e0c1273082e12a7ece05.gif](https://i.pinimg.com/originals/03/3b/7f/033b7fbbfe589c3c4bc34e6c1759fe97.gif)" width="120" alt="pink aesthetic gif">
+</p>
+
 👨🏻‍💻 **About Me**<img src="https://raw.githubusercontent.com/sanjay-kv/sanjay-kv/refs/heads/main/Assets/git-home.gif" min-width="300px" max-width="200px" width="250px" align="right"> 
 ✨ I am currently working on my GitHub profile. <br>
 🌱 I am 10th grade student, works on  my portfolio  <br>
