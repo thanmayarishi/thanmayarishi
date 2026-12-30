@@ -40,7 +40,7 @@ $ whoami
 
 Quick Snapshot
 
-<img src="https://i.pinimg.com/originals/e7/d7/6a/e7d76abc0a77313464b0388a75940839.gif" align="left" width="150" alt="decorative gif">
+<img src="https://i.pinimg.com/originals/e7/d7/6a/e7d76abc0a77313464b0388a75940839.gif" align="left" width="225" alt="decorative gif">
 
 <table align="right">
   <tr><th>Focus</th><th>Details</th></tr>
