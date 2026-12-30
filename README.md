@@ -53,11 +53,27 @@ $ whoami
 
 <br clear="both">
 
+<p align="center">
+  <img src="https://img.shields.io/badge/projects-ffffff?style=for-the-badge" height="40" alt="projects">
+</p>
 
-| Project | Description & Links | Tech Stack |
-|---|---|---|
-| **Pomodoro Pal** | Custom focus timer built for you with customizable work/break intervals.<br>🔗 [Live App](https://father-focus-timer.lovable.app/) • [Source Code](https://github.com/thanmaya258/papa-s-pomodoro-pal) | TypeScript, React, AI |
-| **Kitten Cafe Study Time** | Cozy study session tracker designed to make daily homework blocks engaging.<br>🔗 [Source Code](https://github.com/thanmaya258/kitten-cafe-study-time) | HTML, CSS, JS |
+<table align="center">
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <h3>🍅 Pomodoro Pal</h3>
+      <p>Custom focus timer with adjustable work and break intervals.</p>
+      <p><code>TypeScript</code> <code>React</code> <code>AI</code></p>
+      <a href="https://father-focus-timer.lovable.app/"><img src="https://img.shields.io/badge/live_app-f48fb1?style=for-the-badge" alt="Live app"></a>
+      <a href="https://github.com/thanmaya258/papa-s-pomodoro-pal"><img src="https://img.shields.io/badge/code-f9b3cc?style=for-the-badge" alt="Source code"></a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <h3>🐱 Kitten Cafe Study Time</h3>
+      <p>Cozy study tracker that makes daily homework blocks more fun.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JS</code></p>
+      <a href="https://github.com/thanmaya258/kitten-cafe-study-time"><img src="https://img.shields.io/badge/code-f9b3cc?style=for-the-badge" alt="Source code"></a>
+    </td>
+  </tr>
+</table>
 ---
 <details>	
  <summary><b>📝 Curated Articles</b></summary><br>
