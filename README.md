@@ -29,10 +29,11 @@ $ whoami
 
 <img src="https://i.pinimg.com/originals/03/3b/7f/033b7fbbfe589c3c4bc34e6c1759fe97.gif" align="right" width="225" alt="decorative gif">
 
-✨ I am currently working on my GitHub profile. <br>
-🌱 I am 10th grade student, works on  my portfolio  <br>
-📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/thanmaya-thattaparambil-rishi-b51a103b6)<br>
-👯 I'm learning opensource from [recodehive](https://github.com/recodehive/recode-website)<br>
+- I am currently working on my GitHub profile. <br>
+- I an 11th grade student, working on  my portfolio  <br>
+- How to reach me: [Gmail](thanmaya.rishi@gmail.com)<br>
+- I'm learning opensource from [recodehive](https://github.com/recodehive/recode-website)<br>
+
 💬 Ask me about Community Building, Opensource <br>
 
 <br clear="both">
