@@ -24,7 +24,7 @@ $ whoami
 -----------------------------------------------------------
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=36&color=D4799A&center=true&vCenter=true&repeat=false&width=400&height=60&lines=%E2%99%A1+about+me+%E2%99%A1" alt="about me">
+  <img src="https://img.shields.io/badge/about_me-ffffff?style=for-the-badge" height="40" alt="about me">
 </p>
 
 👨🏻‍💻 **About Me**<img src="https://raw.githubusercontent.com/sanjay-kv/sanjay-kv/refs/heads/main/Assets/git-home.gif" min-width="300px" max-width="200px" width="250px" align="right"> 
