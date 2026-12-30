@@ -29,7 +29,7 @@ $ whoami
 
 
 👨🏻‍💻 **About Me** 
-<img src="https://i.pinimg.com/originals/03/3b/7f/033b7fbbfe589c3c4bc34e6c1759fe97.gif" align="right" width="150" height="250" alt="decorative gif">
+<img src="https://i.pinimg.com/originals/03/3b/7f/033b7fbbfe589c3c4bc34e6c1759fe97.gif" align="right" width="150" height="200" alt="decorative gif">
 ✨ I am currently working on my GitHub profile. <br>
 🌱 I am 10th grade student, works on  my portfolio  <br>
 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/thanmaya-thattaparambil-rishi-b51a103b6)<br>
