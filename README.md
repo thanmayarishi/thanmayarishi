@@ -75,37 +75,22 @@ $ whoami
   </tr>
 </table>
 ---
-<details>	
- <summary><b>📝 Curated Articles</b></summary><br>
-
-
-I write regular blog posts, read it on my personal website [Portfolio](#)👇
-<br><img src="https://raw.githubusercontent.com/sanjay-kv/sanjay-kv/refs/heads/main/Assets/git-fly-left.gif" min-width="300px" max-width="250px" width="275px" align="right"> 
-<br>
-  📘 [GitHub Cheat sheet | Complete Tutorials.](#)<br>
-  📙 [Develop SQL Skills, SQL for Dummies](#)<br>
-  📒 [How Single Sign-on Works - Case Study](#)<br>
-  📕 [The Retrospective of My 2025:](#)<br>
-  📗 [Mastering Your First 90 Days in Tech](#)<br>
-➡️ [more blog posts...](#)
-</details> 
-
-![Profile Views](https://komarev.com/ghpvc/?username=thanmaya258&label=Profile%20views&color=0e75b6&style=flat)
-
+<details>
+  <summary><b>portfolio</b></summary>
+  <br>
+  <p align="center">
+    Take a look at what I've been building.
+    <br><br>
+    <a href="https://thanmaya258.github.io/thanmaya-portfolio/"><img src="https://img.shields.io/badge/visit_my_portfolio-f48fb1?style=for-the-badge" alt="Visit my portfolio"></a>
+  </p>
+</details>
 
 <p align="center">
-  <a href="mailto:thanmaya.rishi@gmail.com">
-    <img alt="sanjay email" src="https://bear-images.sfo2.cdn.digitaloceanspaces.com/naren/mailput.gif" align="left" />
-  </a>
-  <a href="https://notbyai.fyi/#not-by-ai-mission">
-    <img width="131" alt="Written-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/user-attachments/assets/847dd474-1d1d-462a-a115-d162e544f714" align="right" />
-  </a>
-  Do you want to develop something together? ⟶ <a href="https://www.linkedin.com/in/thanmaya-thattaparambil-rishi-b51a103b6">Contact Details</a><br>
-  <b>Show some ❤️ by starring some of the repositories!.</b><br>
-  Thanks for visiting my profile.
+  <b>thanks for stopping by.</b><br>
+  have an idea we could build together? <a href="mailto:thanmaya.rishi@gmail.com">send me a note</a>
+  <br><br>
+  <img src="https://komarev.com/ghpvc/?username=thanmaya258&label=profile+views&color=f48fb1&style=flat" alt="profile views">
 </p>
-<br clear="both" />
-
 
 <!--- Footer End -->
 
