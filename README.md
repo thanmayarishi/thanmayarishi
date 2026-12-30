@@ -2,7 +2,7 @@
 $ whoami
 ```
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=900&size=48&color=FF8FBF&background=FFFFFF&center=true&vCenter=true&repeat=false&width=900&height=180&lines=hi+there%2C+im+thanmaya" alt="hi there, im thanmaya" width="100%">
+  <img src="https://readme-typing-svg.demolab.com?font=Great+Vibes&size=60&color=FF8FBF&background=FFFFFF&center=true&vCenter=true&repeat=false&width=900&height=180&lines=hi+there%2C+im+thanmaya" alt="hi there, im thanmaya" width="100%">
 </p>
 
 <!--- Adding Header Elements -->
