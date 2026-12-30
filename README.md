@@ -6,7 +6,6 @@ $ whoami
   <img src="https://capsule-render.vercel.app/api?type=waving&color=ffffff&height=200&section=header&text=hi%20there,%20im%20thanmaya&fontColor=d4799a&fontSize=45" alt="hi there, im thanmaya" width="100%">
 </p>
 
-<img src="https://i.pinimg.com/originals/0d/3e/21/0d3e21e54438e0c1273082e12a7ece05.gif" align="right" width="200" alt="pink aesthetic image">
 <!--- Adding Header Elements -->
 <p align="center">
   <a href="https://thanmaya258.github.io/thanmaya-portfolio/"><img src="https://img.shields.io/badge/♡_portfolio-f48fb1?style=for-the-badge" alt="Portfolio"></a>
@@ -16,6 +15,10 @@ $ whoami
   <a href="https://pin.it/jRTzhnUML"><img src="https://img.shields.io/badge/୨୧_pinterest-f7a1bf?style=for-the-badge" alt="Pinterest"></a>
   <a href="https://letterboxd.com/thanmayax/"><img src="https://img.shields.io/badge/✿_letterboxd-f9b3cc?style=for-the-badge" alt="Letterboxd"></a>
   <a href="https://serializd.com/user/thanmayax/profile"><img src="https://img.shields.io/badge/♡_serializd-f48fb1?style=for-the-badge" alt="Serializd"></a>
+</p>
+
+<p align="center">
+  <img src="https://i.pinimg.com/originals/0d/3e/21/0d3e21e54438e0c1273082e12a7ece05.gif" width="200" alt="pink aesthetic gif">
 </p>
 
 -----------------------------------------------------------
