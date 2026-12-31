@@ -23,18 +23,36 @@ $ whoami
 -----------------------------------------------------------
 
 <p align="center">
-  <img src="https://img.shields.io/badge/about_me-ffffff?style=for-the-badge" height="40" alt="about me">
+  <img src="https://img.shields.io/badge/quick_snapshot-ffffff?style=for-the-badge" height="40" alt="quick snapshot">
 </p>
 
-<img src="https://i.pinimg.com/originals/03/3b/7f/033b7fbbfe589c3c4bc34e6c1759fe97.gif" align="right" width="225" alt="decorative gif">
-
-- I am currently working on my GitHub profile. <br>
-- I an 11th grade student, working on  my portfolio  <br>
-- How to reach me: thanmaya.rishi@gmail.com <br>
-- I'm learning opensource from [recodehive](https://github.com/recodehive/recode-website)<br>
-- I love designing
-
-💬 Ask me about Community Building, Opensource <br>
+<table align="center" border="0" cellpadding="10" cellspacing="0">
+  <tr>
+    <td align="center" valign="middle" width="35%">
+      <img src="https://i.pinimg.com/originals/b8/91/3a/b8913acc7cea4ff3fbdf23f2afa1aaa9.gif" width="225" alt="Sailor Moon decorative gif">
+    </td>
+    <td align="center" valign="middle" width="65%">
+      <table>
+        <tr>
+          <th>Focus</th>
+          <th>Details</th>
+        </tr>
+        <tr>
+          <td>Current Work</td>
+          <td>Improving my GitHub profile<br>and making new projects</td>
+        </tr>
+        <tr>
+          <td>Learning</td>
+          <td>Mobile apps (Android Studio)<br>and VR/game design (Unity 3D)</td>
+        </tr>
+        <tr>
+          <td>Fun Fact</td>
+          <td>Always curious and ready<br>to learn new things</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
 <br clear="both">
 
